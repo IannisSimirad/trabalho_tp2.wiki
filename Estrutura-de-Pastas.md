@@ -1,8 +1,8 @@
 # Estrutura de Pastas
-- **pasta-base/**
+- **pasta-base**
   - [`Readme.txt`]
   - [`Requirements.txt`]
-  - **pasta-src/**
+  - **pasta-src**
     - [`Clientes.py`]
     - [`Faturas.py`]
     - [`io_ficheiro.py`]
