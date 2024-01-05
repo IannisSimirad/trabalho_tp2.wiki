@@ -23,7 +23,7 @@ Branches Separados para Recursos/Fixes: Para funcionalidades ou correções maio
 
 * Crie um Branch para sua Tarefa🌱: git checkout -b nome_da_tarefa
 
-* Faça as Modificações Necessárias
+* Faça as Modificações Necessárias🛠️
 
 * Adicione e Faça Commit das Alterações: git add . e git commit -m "Descrição da alteração"
 
