@@ -3,7 +3,7 @@
 ## Clonando o Repositório
 Para clonar este repositório, utilize o seguinte comando:
 
-## bash
+## Bash
 Copy code
 git clone <url_do_repositorio>
 Certifique-se de substituir <url_do_repositorio> pela URL real do seu repositório.
