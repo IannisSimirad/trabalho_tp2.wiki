@@ -1,4 +1,4 @@
-### Wiki do Repositório
+# Wiki do Repositório
 
 ## Clonando o Repositório
 Para clonar este repositório, utilize o seguinte comando:
@@ -19,7 +19,7 @@ Commits Diretos: Pequenas correções ou ajustes podem ser cometidas diretamente
 Branches Separados para Recursos/Fixes: Para funcionalidades ou correções maiores, crie um novo branch a partir do main. Faça suas alterações neste branch e, quando estiver pronto para integração, abra um pedido de pull (pull request).
 
 ## Políticas de Desenvolvimento/Fluxo
-# Desenvolvimento no Branch Main
+### Desenvolvimento no Branch Main
 * Commits Diretos✅: Pequenas correções ou ajustes podem ser cometidas diretamente no main.
 
 * Branches Separados para Recursos/Fixes🌿: Para funcionalidades ou correções maiores, crie um novo branch a partir do main. Faça suas alterações neste branch e, quando estiver pronto para integração, abra um pedido de pull (pull request).
