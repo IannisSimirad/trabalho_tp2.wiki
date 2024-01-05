@@ -25,14 +25,14 @@ Branches Separados para Recursos/Fixes: Para funcionalidades ou correções maio
 
 * Faça as Modificações Necessárias🛠️
 
-* Adicione e Faça Commit das Alterações: git add . e git commit -m "Descrição da alteração"
+* Adicione e Faça Commit das Alterações💬: git add . e git commit -m "Descrição da alteração"
 
-* Atualize o Branch Main: Antes de mesclar suas alterações, certifique-se de ter a versão mais recente do main. git checkout main e git pull origin main
+* Atualize o Branch Main🔄: Antes de mesclar suas alterações, certifique-se de ter a versão mais recente do main. git checkout main e git pull origin main
 
-* Integre suas Alterações ao Main: Abra um Pull Request no GitHub, Bitbucket, ou na plataforma de hospedagem de código-fonte que estiver utilizando.
+* Integre suas Alterações ao Main🚀: Abra um Pull Request no GitHub, Bitbucket, ou na plataforma de hospedagem de código-fonte que estiver utilizando.
 
-* Revisão e Mesclagem: Peça a revisão de seus pares, faça as correções necessárias e, quando estiver pronto, o código pode ser mesclado no main.
+* Revisão e Mesclagem✔️: Peça a revisão de seus pares, faça as correções necessárias e, quando estiver pronto, o código pode ser mesclado no main.
 
-* Exclua o Branch da Tarefa (Opcional): Após a mesclagem, você pode excluir o branch da tarefa se não precisar mais dele: git branch -d nome_da_tarefa
+* Exclua o Branch da Tarefa (Opcional)🗑️: Após a mesclagem, você pode excluir o branch da tarefa se não precisar mais dele: git branch -d nome_da_tarefa
 
 * Lembre-se de adaptar estas instruções de acordo com as necessidades específicas do seu projeto. Se você começar a trabalhar com mais branches ou adotar um fluxo de trabalho mais complexo, essas diretrizes podem ser ajustadas.
