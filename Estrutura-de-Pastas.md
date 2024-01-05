@@ -2,7 +2,7 @@
 - **pasta-base/**
   - [`Readme.txt`]
   - [`Requirements.txt`]
-  - **src/**
+  - **pasta-src/**
     - [`Clientes.py`]
     - [`Faturas.py`]
     - [`io_ficheiro.py`]
