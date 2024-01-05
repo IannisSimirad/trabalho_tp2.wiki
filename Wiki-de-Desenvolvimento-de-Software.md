@@ -21,7 +21,7 @@ Branches Separados para Recursos/Fixes: Para funcionalidades ou correções maio
 ## Fluxo de Trabalho Básico
 * Clone o Repositório🌀: git clone <url_do_repositorio>
 
-* Crie um Branch para sua Tarefa: git checkout -b nome_da_tarefa
+* Crie um Branch para sua Tarefa🌱: git checkout -b nome_da_tarefa
 
 * Faça as Modificações Necessárias
 
